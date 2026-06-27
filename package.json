@@ -1,0 +1,13 @@
+{
+  "name": "maple-angry-pang",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Standalone mobile canvas slingshot game inspired by Maple Pang and Angry Birds.",
+  "scripts": {
+    "check": "node --check game.js",
+    "fetch-assets": "powershell -ExecutionPolicy Bypass -File scripts/fetch-maplestory-assets.ps1",
+    "smoke": "node scripts/smoke.js",
+    "stress": "node scripts/stress.js",
+    "test": "npm run check && npm run smoke && npm run stress"
+  }
+}

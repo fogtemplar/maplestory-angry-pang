@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>MapleStory Angry Pang</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="shell">
+    <section class="topbar" aria-label="게임 정보">
+      <div class="brand">
+        <span class="mark"></span>
+        <strong>MapleStory Angry Pang</strong>
+      </div>
+      <button id="muteButton" class="iconButton" type="button" aria-label="소리 켜기/끄기">♪</button>
+      <button id="pauseButton" class="iconButton" type="button" aria-label="일시정지">Ⅱ</button>
+    </section>
+
+    <section class="hud" aria-label="진행 상황">
+      <div><span>Stage</span><strong id="level">1</strong></div>
+      <div><span>Score</span><strong id="score">0</strong></div>
+      <div><span>Target</span><strong id="target">0</strong></div>
+      <div><span>Shots</span><strong id="shotsLeft">0</strong></div>
+      <div><span>Power</span><strong id="power">0%</strong></div>
+      <div><span>Stars</span><strong id="stars">0</strong></div>
+    </section>
+
+    <section id="bossHud" class="bossHud" hidden>
+      <div class="bossMeta">
+        <strong id="bossName">Boss</strong>
+        <span id="bossHpText">0 / 0</span>
+      </div>
+      <div class="bossBar"><span id="bossHpFill"></span></div>
+    </section>
+
+    <div class="gameFrame">
+      <canvas id="game" width="1440" height="2560" aria-label="MapleStory Angry Pang game"></canvas>
+      <canvas id="next" width="180" height="180" aria-label="다음 발사체"></canvas>
+      <div id="effectLayer" aria-hidden="true"></div>
+      <div id="gameToast" class="toast" aria-live="polite"></div>
+      <div id="overlay" class="overlay" hidden>
+        <div class="overlayPanel">
+          <h1 id="overlayTitle">Ready</h1>
+          <p id="overlayText">새총을 당겨 몬스터 구조물을 무너뜨리세요.</p>
+          <div class="overlayActions">
+            <button id="resumeButton" type="button">계속</button>
+            <button id="retryButton" type="button">다시하기</button>
+            <button id="rankButton" type="button">랭킹 등록</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </main>
+  <script src="game.js"></script>
+</body>
+</html>
